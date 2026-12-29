@@ -1,65 +1,80 @@
-# Healthcare Cybersecurity Risk Assessment
 
-## Project Overview
+# Enterprise Cybersecurity Risk Assessment
+
+## Northstar Health Group
+
+**Project:** 01 - Enterprise Cybersecurity Risk Assessment  
+**Industry:** Healthcare  
+**Framework:** NIST Cybersecurity Framework 2.0  
+**Project Status:** In Progress  
+**Project Type:** Simulated Case Study
+
+---
+
+## 1. Project Overview
 
 This project demonstrates the application of cybersecurity risk management principles within a fictional healthcare organisation.
 
-The assessment identifies, analyses and evaluates potential information security risks that could affect the confidentiality, integrity and availability of sensitive healthcare information and critical IT systems.
+Northstar Health Group is a simulated healthcare provider operating two hospitals and three outpatient clinics, employing approximately 500 staff members.
 
-The project applies a structured risk assessment methodology to identify security threats, evaluate vulnerabilities, determine risk levels and recommend appropriate mitigation measures.
+The organisation relies on electronic health records, hospital servers, patient appointment systems and cloud-based business applications.
 
-## Project Objectives
+The objective is to conduct an initial cybersecurity risk assessment, identify potential threats and vulnerabilities, evaluate organisational exposure and recommend appropriate risk treatment measures.
 
-- Identify key cybersecurity risks within a healthcare environment.
-- Assess potential threats and vulnerabilities affecting information systems.
-- Evaluate risks based on likelihood and business impact.
-- Develop a structured cybersecurity risk register.
-- Recommend risk treatment and mitigation strategies.
-- Present findings through a risk assessment report and risk heatmap.
+## 2. Project Objectives
 
-## Scope
+- Identify critical organisational information assets.
+- Identify relevant cybersecurity threats and vulnerabilities.
+- Evaluate likelihood and business impact.
+- Develop an enterprise cybersecurity risk register.
+- Recommend appropriate security controls.
+- Communicate findings through an executive report.
 
-The assessment considers the following areas:
+## 3. Methodology
 
-- Patient information and electronic health records.
-- Access control and user privileges.
-- Network and infrastructure security.
-- Data protection and privacy.
-- Third-party and vendor security.
-- Backup, recovery and business continuity.
-- Incident detection and response.
+The assessment uses principles from:
 
-## Methodology
+- NIST Cybersecurity Framework 2.0
+- NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments
 
-The assessment uses a qualitative risk assessment approach based on likelihood and impact scoring.
+A qualitative 5x5 likelihood and impact scoring model will be used for the initial risk evaluation.
 
-Risks are classified into:
+## 4. Scope
 
-- Low
-- Medium
-- High
-- Critical
+The simulated assessment considers:
 
-The project draws on relevant principles from the NIST Cybersecurity Framework (CSF) 2.0 and established information security risk management practices.
+- Electronic Health Records (EHR)
+- Hospital servers
+- Patient appointment platforms
+- Employee HR systems
+- Hospital network infrastructure
 
-## Project Deliverables
+## 5. Key Deliverables
 
-| Deliverable | Description |
+| Deliverable | Status |
 |---|---|
-| Risk Register | Identified risks, ratings, ownership and treatment plans |
-| Risk Assessment Report | Documented findings and recommendations |
-| Risk Heatmap | Visual representation of risk exposure |
+| Project documentation | In progress |
+| Asset inventory | Pending |
+| Cybersecurity risk register | Pending |
+| Risk heat map | Pending |
+| Risk assessment report | Pending |
+| Executive presentation | Pending |
 
-## Project Status
+## 6. Important Disclaimer
 
-**Status:** In Progress
+Northstar Health Group is a fictional organisation created for educational and portfolio development purposes.
 
-**Project Type:** Practical GRC Portfolio Project
+All risks, assets, scenarios, assessments and recommendations are illustrative. No real organisation has been assessed.
 
-**Industry:** Healthcare
+This project does not represent a formal audit, certification or independent security assessment.
 
-**Environment:** Fictional organisation / simulated assessment
+## 7. Learning Outcomes
 
-## Disclaimer
+This project aims to demonstrate practical understanding of:
 
-This is an independent educational portfolio project based on a fictional healthcare organisation. It does not represent an actual security assessment or audit of a real organisation.
+- Cybersecurity risk identification
+- Risk analysis and evaluation
+- Risk treatment
+- Security control recommendations
+- GRC documentation
+- Executive risk communication
